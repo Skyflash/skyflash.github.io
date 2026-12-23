@@ -8,7 +8,7 @@ intro: "The Elder Scrolls III: Morrowind ha rivoluzionato i canoni di libertà i
 image: /static/assets/img/blog/29-morrowind.jpg
 keywords: "morrowind,traduzione,ita,download,itp"
 categories: ["Fuori dall'Ufficio"]
-tags: [morrowind,itp,games]
+tags: [morrowind,itp,games,traduzione]
 icon: fa-gamepad
 seo:
     links: /blog/fuori-ufficio/la-traduzione-in-italiano-di-planescape-torment-del-team-itp/

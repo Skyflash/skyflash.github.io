@@ -1,6 +1,17 @@
 # projects section data — name/desc sono mappe {it, en}
 # Suggest projects' img be located at '/static/assets/img/landing', and edit following img items.
 - name:
+    it: "Progetto Lanterna (Le leggendarie avventure testuali degli anni '80, finalmente in italiano)"
+    en: "Progetto Lanterna (The legendary text adventures of the '80s, finally in Italian)"
+  gh_user: progetto-lanterna
+  repo: progetto-lanterna
+  url: https://progettolanterna.com/
+  img: /static/assets/img/landing/progetto-lanterna.png
+  desc:
+    it: "Il Progetto Lanterna nasce per restituire quei giochi a chi non ha mai potuto goderseli fino in fondo, e per farli scoprire a chi allora non c'era."
+    en: "Progetto Lanterna was born to give those games back to the people who never got to enjoy them all the way through, and to let those who weren't around back then discover them."
+
+- name:
     it: My Personal Resume & Blog (Un tema per Jekyll)
     en: Personal Resume & Blog (A Jekyll theme)
   gh_user: Skyflash

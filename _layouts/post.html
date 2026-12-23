@@ -70,7 +70,18 @@ layout: default
   {% assign minCommonTags = 1 %}
   {% assign maxRelatedCounter = 0 %}
   {% assign related = "" | split: "" %}
+  {% comment %} front matter `related:` = elenco di URL di post da mostrare per primi fra i correlati {% endcomment %}
+  {% if page.related %}
+    {% for post in site.posts %}
+      {% if page.related contains post.url and post.url != page.url and maxRelatedCounter < maxRelated %}
+        {% assign related = related | push: post %}
+        {% assign maxRelatedCounter = maxRelatedCounter | plus: 1 %}
+      {% endif %}
+    {% endfor %}
+  {% endif %}
   {% for post in site.posts %}
+    {% if maxRelatedCounter >= maxRelated %}{% break %}{% endif %}
+    {% if page.related contains post.url %}{% continue %}{% endif %}
     {% assign sameTagCount = 0 %}
     {% for tag in post.tags %}
       {% if post.url != page.url and post.lang == page.lang and page.tags contains tag %}

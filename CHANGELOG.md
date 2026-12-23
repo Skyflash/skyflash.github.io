@@ -2,6 +2,23 @@
 
 Tutte le modifiche rilevanti al sito sono documentate in questo file.
 
+## [2.3.32] - 2026-12-24 — Post sul Progetto Lanterna
+
+- `_posts/it/2026-12-24-progetto-lanterna-zork-in-italiano.md`: nuovo post, "Progetto Lanterna: le avventure di Zork, finalmente in italiano". Racconta perché il progetto è nato, la ricompilazione dei sorgenti, l'interprete in Rust, il parser italiano, il sito, le illustrazioni da EGA ad Amiga, Zork II e il lavoro con Claude Code. Linka il post sulla traduzione di Morrowind.
+- `_layouts/post.html`: nuovo campo facoltativo `related:` nel front matter, un elenco di URL di post da mostrare per primi fra i correlati; i posti che restano si riempiono come prima, con i post più recenti che hanno un tag in comune. Serviva perché i tag recenti (`claude-code`, `ia`) occupavano sempre tutti e tre i posti.
+- Il post sul Progetto Lanterna ha il tag `traduzione` e `related:` verso il post su Morrowind, che a sua volta prende il tag `traduzione`: così ognuno compare fra i correlati dell'altro.
+- `_posts/en/2026-12-24-progetto-lanterna-zork-in-italian.md`: la versione inglese, "Progetto Lanterna: the Zork adventures, finally in Italian", con `translation_key: progetto-lanterna` come quella italiana. Le stesse immagini; i nomi italiani hanno accanto l'originale inglese (Lord Dimwit Flathead, gli incantesimi dello Stregone, i titoli dei giochi), e la chiusura chiede anche a chi ha tradotto un gioco con parser in un'altra lingua come ha fatto.
+- `static/assets/img/blog/progetto-lanterna/`: A ovest della casa a 32 colori, ingrandita 4x, prima dell'indice (`cover.png`), il confronto EGA/Amiga sulle cascate di Aragain (`ega-amiga.png`), quattro luoghi di Zork I (`galleria.png`), la stanza egizia (`egypt-room.png`) e uno screenshot di una partita sul sito (`partita.jpg`). Dal repo di Lanterna: la copertina Facebook ridotta a 1440x810 (`copertina-facebook.jpg`), che fa da immagine del post, il titolo di Zork II (`zork2-titolo.png`) e le prime quattro illustrazioni di Zork II a 64 colori (`zork2-galleria.png`).
+
+## [2.3.31] - 2026-12-24 — Progetto Lanterna fra i progetti
+
+- `_data/index/projects.yml`: nuovo progetto in cima all'elenco, il Progetto Lanterna (progettolanterna.com, repo `progetto-lanterna/progetto-lanterna`): le avventure testuali degli anni '80 in italiano, a partire da Zork.
+- `static/assets/img/landing/progetto-lanterna.png`: l'immagine della scheda, l'icona quadrata dell'app di Lanterna (512x512).
+
+## [2.3.30] - 2026-12-24 — Competenze: Microsoft 365
+
+- `_data/index/skills.yml`: nuova categoria "Microsoft 365 & Collaborazione", fra Infrastruttura e Sicurezza, con amministrazione, licensing, Exchange Online e Teams / Teams Rooms. In "Sicurezza & Identity" la voce "AD / Entra ID" diventa "Entra ID", perché Active Directory c'è già in Infrastruttura. Lo stesso file alimenta il CV in PDF (`tools/cv/`).
+
 ## [2.3.29] - 2026-11-28 — Title del post sul Colony Plotter
 
 Proposta P3 del SEO Monitor. Nella SERP il title veniva troncato a "ACFS Colony Plotter: dove piantare la prossima bandierina in", quindi "Elite Dangerous" restava fuori e "colonizzare" non c'era.

@@ -29,13 +29,34 @@ categories:
         percentage: 85
 
   - name:
+      it: Microsoft 365 & Collaborazione
+      en: Microsoft 365 & Collaboration
+    skills:
+      - name:
+          it: Amministrazione Microsoft 365
+          en: Microsoft 365 Administration
+        percentage: 90
+      - name:
+          it: Licensing Microsoft 365
+          en: Microsoft 365 Licensing
+        percentage: 90
+      - name:
+          it: Exchange Online
+          en: Exchange Online
+        percentage: 90
+      - name:
+          it: Teams / Teams Rooms
+          en: Teams / Teams Rooms
+        percentage: 85
+
+  - name:
       it: Sicurezza & Identity
       en: Security & Identity
     skills:
       - name:
-          it: AD / Entra ID
-          en: AD / Entra ID
-        percentage: 95
+          it: Entra ID
+          en: Entra ID
+        percentage: 90
       - name:
           it: Fortinet NSE6
           en: Fortinet NSE6
