@@ -39,7 +39,8 @@ module BlogPagination
       page = Jekyll::PageWithoutAFile.new(site, site.source, dir, "pagina#{num}/index.html")
       page.data = index.data.merge(
         "page_num" => num,
-        "permalink" => "#{dir}pagina#{num}/"
+        "permalink" => "#{dir}pagina#{num}/",
+        "sitemap" => false # sono noindex: in sitemap sarebbero un segnale contraddittorio
       )
       redirect = index.data["redirect_from"]
       page.data["redirect_from"] = "#{redirect}pagina#{num}/" if redirect.is_a?(String)

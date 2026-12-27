@@ -2,6 +2,15 @@
 
 Tutte le modifiche rilevanti al sito sono documentate in questo file.
 
+## [2.3.33] - 2026-12-27 — Date vere nella sitemap
+
+Le pagine senza `date` prendevano come `<lastmod>` l'ora della build: col rebuild giornaliero risultavano modificate ogni mattina. I post avevano il difetto opposto, sempre la data di pubblicazione anche dopo una correzione. Google usa `lastmod` solo se lo trova affidabile.
+
+- `_plugins/sitemap_lastmod.rb`: nuovo plugin, prende la data dall'ultimo commit del file. Per CV, progetti e home contano anche i file `_data/index/*.yml` che mostrano; per home, blog e categorie anche l'ingresso di un nuovo post in elenco. Layout, CSS e testi comuni non contano.
+- `sitemap.xml`: usa quella data al posto di `site.time`, `post.date` e `page.date`. Se la data non si può ricavare `<lastmod>` viene omesso. `sitemap.lastmod` nel front matter continua ad avere la precedenza.
+- `.github/workflows/pages.yml`: `fetch-depth: 0`, perché al plugin serve la storia completa.
+- `_plugins/blog_pagination.rb`: le pagine 2..N del blog, che sono `noindex`, escono dalla sitemap. URL totali: 76 → 74.
+
 ## [2.3.32] - 2026-12-24 — Post sul Progetto Lanterna
 
 - `_posts/it/2026-12-24-progetto-lanterna-zork-in-italiano.md`: nuovo post, "Progetto Lanterna: le avventure di Zork, finalmente in italiano". Racconta perché il progetto è nato, la ricompilazione dei sorgenti, l'interprete in Rust, il parser italiano, il sito, le illustrazioni da EGA ad Amiga, Zork II e il lavoro con Claude Code. Linka il post sulla traduzione di Morrowind.
