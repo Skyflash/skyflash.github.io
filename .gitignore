@@ -9,7 +9,6 @@ _site
 !.claude/skills/
 node_modules
 npm-debug.log
-seo-data/
 SEO-REPORT.md
 
 # CV in PDF: dati personali e output della versione recruiter (tools/cv/)
